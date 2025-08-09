@@ -1,0 +1,12 @@
+# Python virtual environments
+venv/
+.env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+# VS Code settings
+.vscode/
+# Jupyter Notebook checkpoints
+*.ipynb_checkpoints/
